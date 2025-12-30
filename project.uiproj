@@ -1,0 +1,6 @@
+{
+  "Name": "AttendanceCalculation",
+  "ProjectType": "Process",
+  "Description": "AttendanceCalculation",
+  "MainFile": "Main.xaml"
+}
